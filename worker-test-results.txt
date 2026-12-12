@@ -1,0 +1,13 @@
+PASS install precaches five verified assets
+PASS activation deletes only stale same-scope cache
+PASS root navigation maps to verified index
+PASS foreign cache ignored
+PASS poisoned cache repaired from network
+PASS verified offline cache served
+PASS poisoned offline cache fails closed
+PASS tampered network asset rejected
+PASS out-of-scope requests not intercepted
+PASS other-origin requests not intercepted
+PASS non-GET not intercepted
+PASS query URL not intercepted
+12 worker logic checks passed (mocked service worker environment)

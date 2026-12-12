@@ -1,0 +1,12 @@
+// Only this app's explicit, integrity-checked files can be served from its cache.
+'use strict';
+const ROOT=new URL(self.registration.scope), PREFIX='phasebound-v045:'+ROOT.href+':';
+const HASHES={"icon-192.png": "439295c33f2c7748cfb994dc621ffc9ac6963ccb58b8a3d2f4523695c5e401d3", "index.html": "d2de4701888b6a71f3e177b8b132bdd19f5ec6ad98d82ec868b064d2344d7b4a", "icon-maskable.png": "715f088f5ca5b51586d5199f37e3c698fab02f6f26053a77bb06f746974e98c1", "icon-512.png": "715f088f5ca5b51586d5199f37e3c698fab02f6f26053a77bb06f746974e98c1", "manifest.webmanifest": "48c70547b449be5b7f24c4aa65874fd64b58488db164f1a07ecded8e853b2c08"};
+const CACHE=PREFIX+'d2de4701888b6a71';
+const urls=new Map(Object.entries(HASHES).map(([name,hash])=>[new URL(name,ROOT).href,hash]));
+const INDEX=new URL('index.html',ROOT).href;
+async function valid(response,hash){if(!response||!response.ok||response.redirected)return false;const bytes=await response.clone().arrayBuffer();if(bytes.byteLength>1000000)return false;const digest=await crypto.subtle.digest('SHA-256',bytes);return Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')===hash;}
+async function retrieve(url,hash){const response=await fetch(url,{cache:'no-store',redirect:'error',credentials:'omit'});if(!await valid(response,hash))throw Error('Asset integrity check failed');return response;}
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);try{for(const [url,hash] of urls)await cache.put(url,await retrieve(url,hash));}catch(e){await caches.delete(CACHE);throw e;}await self.skipWaiting();})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
+self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==ROOT.origin)return;const url=u.href===ROOT.href&&r.mode==='navigate'?INDEX:u.href;const hash=urls.get(url);if(!hash)return;event.respondWith((async()=>{const cache=await caches.open(CACHE);const cached=await cache.match(url);if(await valid(cached,hash))return cached;try{const response=await retrieve(url,hash);await cache.put(url,response.clone());return response;}catch(e){return new Response('Phasebound asset unavailable or failed integrity check.',{status:503,headers:{'Content-Type':'text/plain','Cache-Control':'no-store'}});}})());});

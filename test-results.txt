@@ -1,0 +1,48 @@
+HTTP allow /
+HTTP allow /index.html
+HTTP allow /sw.js
+HTTP allow /manifest.webmanifest
+HTTP allow /icon-192.png
+HTTP allow /icon-512.png
+HTTP allow /icon-maskable.png
+HTTP deny /serve.py
+HTTP deny /headers.json
+HTTP deny /_headers
+HTTP deny /../serve.py
+HTTP deny /%2e%2e/serve.py
+HTTP deny /index.html?x=1
+HTTP deny //serve.py
+HTTP deny /public/
+HTTP deny /README.txt
+HTTP method denied POST
+HTTP method denied PUT
+HTTP method denied DELETE
+HTTP method denied PATCH
+HTTP method denied OPTIONS
+HTTP method denied TRACE
+DNS rebinding host blocked
+cross-site blocked
+HEAD body empty
+security headers
+standalone HTML menu renders (set_content)
+save rejects wrong record shape
+save sanitizes malicious field values
+1000 fuzzed save objects normalize safely
+valid save round trip
+stage guard rejects invalid IDs
+CSP blocks injected inline script
+CSP blocks network fetch with policy violation
+CSP blocks inline event handler
+CSP blocks unauthorized CSS
+keyboard moves player
+all six gun trajectories both directions
+all 15 stages lethal spikes while invulnerable
+five bosses accept weapon damage and complete
+first boss neutral attacks both phases
+corrupted save recovers with visible warning
+oversized save recovers with visible warning
+no unexpected page exceptions
+mobile controls visible
+mobile shoot input
+fresh standalone HTML renders
+47 checks passed (see process exit status for complete run).
