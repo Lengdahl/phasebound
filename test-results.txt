@@ -1,48 +1,8 @@
-HTTP allow /
-HTTP allow /index.html
-HTTP allow /sw.js
-HTTP allow /manifest.webmanifest
-HTTP allow /icon-192.png
-HTTP allow /icon-512.png
-HTTP allow /icon-maskable.png
-HTTP deny /serve.py
-HTTP deny /headers.json
-HTTP deny /_headers
-HTTP deny /../serve.py
-HTTP deny /%2e%2e/serve.py
-HTTP deny /index.html?x=1
-HTTP deny //serve.py
-HTTP deny /public/
-HTTP deny /README.txt
-HTTP method denied POST
-HTTP method denied PUT
-HTTP method denied DELETE
-HTTP method denied PATCH
-HTTP method denied OPTIONS
-HTTP method denied TRACE
-DNS rebinding host blocked
-cross-site blocked
-HEAD body empty
-security headers
-standalone HTML menu renders (set_content)
-save rejects wrong record shape
-save sanitizes malicious field values
-1000 fuzzed save objects normalize safely
-valid save round trip
-stage guard rejects invalid IDs
-CSP blocks injected inline script
-CSP blocks network fetch with policy violation
-CSP blocks inline event handler
-CSP blocks unauthorized CSS
-keyboard moves player
-all six gun trajectories both directions
-all 15 stages lethal spikes while invulnerable
-five bosses accept weapon damage and complete
-first boss neutral attacks both phases
-corrupted save recovers with visible warning
-oversized save recovers with visible warning
-no unexpected page exceptions
-mobile controls visible
-mobile shoot input
-fresh standalone HTML renders
-47 checks passed (see process exit status for complete run).
+Phasebound v0.4.7 — 20 December 2026
+
+96 game and integrity checks passed in tests/test_practice.cjs. Tests load both shipped game scripts in Node with simulated page elements, events and storage. The touch configuration also exercises reduced motion. Cases include all stage and boss starts, phase changes, bonus activation and consumption, armor, resets, boss crashes, pause, timing, campaign exit rewards and practice isolation. Each boss was defeated with normal weapon damage and scripted firing and phase switching. Targeted tests also used synthetic state. Selected frames were rendered and inspected using a Canvas implementation. See practice-test-results.txt.
+
+26 local server checks passed with python tests/test_game.py --http-only. See http-test-results.txt.
+12 service worker checks passed with Node and mocked worker APIs. See worker-test-results.txt.
+
+The Chromium executable was unavailable. The extended Playwright suite was not run for this build. Actual browser layout, Windows launcher, physical phones, PWA installation and offline updates, and complete human campaign playthroughs remain unverified.

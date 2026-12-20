@@ -1,0 +1,97 @@
+PASS Same game script in both editions
+PASS style digest in CSP
+PASS script digest in CSP
+PASS style digest in CSP
+PASS script digest in CSP
+PASS script digest in CSP
+PASS keyboard campaign locks enforced
+PASS keyboard cancel test picker restores live run
+PASS keyboard pause opens picker
+PASS keyboard all shortcuts available
+PASS keyboard invalid targets rejected
+PASS keyboard 15 stage starts, skills, lethal spikes and finishes
+PASS keyboard timed crash, pause, clock and health vs The Gatekeeper
+PASS keyboard timed crash, pause, clock and health vs Prism Warden
+PASS keyboard timed crash, pause, clock and health vs The Archivist
+PASS keyboard timed crash, pause, clock and health vs Iron Bloom
+PASS keyboard timed crash, pause, clock and health vs The Null King
+PASS keyboard 5 arenas, weapons, respawns, restarts, wins, retries and next boss
+PASS keyboard matching orb damages phase 0
+PASS keyboard orb telegraph grants nothing in phase 0
+PASS keyboard opposite orbs cap at +3 in phase 0
+PASS keyboard armor, phase and weapon switches preserve charge 0
+PASS keyboard one bonus per hit even with three pellets 0
+PASS keyboard death resets charge 0
+PASS keyboard matching orb damages phase 1
+PASS keyboard orb telegraph grants nothing in phase 1
+PASS keyboard opposite orbs cap at +3 in phase 1
+PASS keyboard armor, phase and weapon switches preserve charge 1
+PASS keyboard one bonus per hit even with three pellets 1
+PASS keyboard death resets charge 1
+PASS keyboard opposite beams give no charge
+PASS keyboard matching beams hurt
+PASS keyboard arena restart cancels wreck
+PASS keyboard campaign stage exit held during crash
+PASS keyboard stage waits for exit after crash
+PASS keyboard exit completes stage after crash
+PASS keyboard live combat with normal shots vs The Gatekeeper
+PASS keyboard live combat with normal shots vs Prism Warden
+PASS keyboard live combat with normal shots vs The Archivist
+PASS keyboard live combat with normal shots vs Iron Bloom
+PASS keyboard live combat with normal shots vs The Null King
+PASS keyboard campaign unchanged, zero practice writes
+PASS keyboard campaign still locked after practice
+PASS keyboard campaign loadout restored
+PASS keyboard six guns fire horizontally both directions
+PASS keyboard normal saving resumes
+PASS keyboard campaign exit banks The Gatekeeper once
+PASS keyboard campaign exit banks Prism Warden once
+PASS keyboard campaign exit banks The Archivist once
+PASS keyboard campaign exit banks Iron Bloom once
+PASS keyboard campaign exit banks The Null King once
+PASS touch campaign locks enforced
+PASS touch cancel test picker restores live run
+PASS touch pause opens picker
+PASS touch all shortcuts available
+PASS touch invalid targets rejected
+PASS touch 15 stage starts, skills, lethal spikes and finishes
+PASS touch timed crash, pause, clock and health vs The Gatekeeper
+PASS touch timed crash, pause, clock and health vs Prism Warden
+PASS touch timed crash, pause, clock and health vs The Archivist
+PASS touch timed crash, pause, clock and health vs Iron Bloom
+PASS touch timed crash, pause, clock and health vs The Null King
+PASS touch 5 arenas, weapons, respawns, restarts, wins, retries and next boss
+PASS touch matching orb damages phase 0
+PASS touch orb telegraph grants nothing in phase 0
+PASS touch opposite orbs cap at +3 in phase 0
+PASS touch armor, phase and weapon switches preserve charge 0
+PASS touch one bonus per hit even with three pellets 0
+PASS touch death resets charge 0
+PASS touch matching orb damages phase 1
+PASS touch orb telegraph grants nothing in phase 1
+PASS touch opposite orbs cap at +3 in phase 1
+PASS touch armor, phase and weapon switches preserve charge 1
+PASS touch one bonus per hit even with three pellets 1
+PASS touch death resets charge 1
+PASS touch opposite beams give no charge
+PASS touch matching beams hurt
+PASS touch arena restart cancels wreck
+PASS touch campaign stage exit held during crash
+PASS touch stage waits for exit after crash
+PASS touch exit completes stage after crash
+PASS touch live combat with normal shots vs The Gatekeeper
+PASS touch live combat with normal shots vs Prism Warden
+PASS touch live combat with normal shots vs The Archivist
+PASS touch live combat with normal shots vs Iron Bloom
+PASS touch live combat with normal shots vs The Null King
+PASS touch campaign unchanged, zero practice writes
+PASS touch campaign still locked after practice
+PASS touch campaign loadout restored
+PASS touch six guns fire horizontally both directions
+PASS touch normal saving resumes
+PASS touch campaign exit banks The Gatekeeper once
+PASS touch campaign exit banks Prism Warden once
+PASS touch campaign exit banks The Archivist once
+PASS touch campaign exit banks Iron Bloom once
+PASS touch campaign exit banks The Null King once
+96 checks passed (Node with simulated page, controls and storage)

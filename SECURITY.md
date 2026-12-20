@@ -1,6 +1,12 @@
-# Phasebound v0.4.5 — Security review
+# Phasebound v0.4.7 — Local practice and security notes
 
-Scope: v0.4.4 standalone HTML, game logic, localStorage, PWA service worker/manifest, and Windows local launcher. This is a targeted source review and automated regression suite, not a penetration-test certification.
+Admin is a public practice menu in this single-player build. It has no password, new endpoint, account, persistent entitlement or system privilege. The picker accepts only valid integer stage indexes and only offers direct arenas for boss stages. Practice uses temporary run state. Death and completion handlers skip campaign updates, and persistence also refuses writes during practice. Leaving via Chapters restores normal progression rules. Opening the picker pauses a run. Selecting a target discards the active run, including unbanked items.
+
+Anyone who receives the game can practice every encounter. Consider spoilers before sharing. Local saves are editable and are unsuitable for trusted competition or rewards.
+
+## Earlier hardening review
+
+The following findings and mitigations come from the v0.4.5 review of v0.4.4. They describe the original scope and are not an independent security audit of the new release.
 
 ## Findings and changes
 
@@ -18,4 +24,7 @@ Scope: v0.4.4 standalone HTML, game logic, localStorage, PWA service worker/mani
 The browser sandbox, user device and operating system; application origin and HTTPS host; local launcher and HTTP endpoint; origin storage and caches; user inputs and downloaded package. No backend, accounts, credentials, purchases, remote scoreboards or user-generated shared content are currently present. Local progression is not authoritative. If multiplayer, money, account or leaderboard features are added, perform a new threat model and enforce validation/authorization on a trusted server.
 
 ## Testing
-See test-results.txt and worker-test-results.txt. Tests exercise actual local HTTP requests, Chromium HTML rendering and game functions, synthetic save data (1,000 randomized inputs), CSP policy violations, and mobile emulation. Service-worker install and caching logic is exercised with mocked worker APIs in Node, not actual browser installation. Browser navigation to local/file URLs was blocked by the test environment, so direct navigation, actual PWA offline reload, real Android/iOS, Windows launcher, Safari/Firefox, full manual campaign, production hosting headers, and third-party security review remain unverified. No remote exploit or arbitrary execution on the player's device was demonstrated. Keep browser/OS updated, verify release checksums from a trusted source, and use a dedicated HTTPS host. A checksum distributed with the ZIP is not a signature.
+
+See test-results.txt for the tests run on this release. The HTML policies and worker asset hashes were regenerated for both editions. The same cache prefix allows the service worker to clean up older versions in its own scope. Clear site storage only if you are willing to lose local saves. No physical device testing or independent security certification was performed.
+
+The stored shot bonus and the crash sequence exist only during the fight. This release adds no saved fields, online services or permissions.
