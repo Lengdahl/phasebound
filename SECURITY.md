@@ -1,4 +1,4 @@
-# Phasebound v0.4.7 — Local practice and security notes
+# Phasebound v0.6.1 — Local practice and security notes
 
 Admin is a public practice menu in this single-player build. It has no password, new endpoint, account, persistent entitlement or system privilege. The picker accepts only valid integer stage indexes and only offers direct arenas for boss stages. Practice uses temporary run state. Death and completion handlers skip campaign updates, and persistence also refuses writes during practice. Leaving via Chapters restores normal progression rules. Opening the picker pauses a run. Selecting a target discards the active run, including unbanked items.
 
@@ -27,4 +27,23 @@ The browser sandbox, user device and operating system; application origin and HT
 
 See test-results.txt for the tests run on this release. The HTML policies and worker asset hashes were regenerated for both editions. The same cache prefix allows the service worker to clean up older versions in its own scope. Clear site storage only if you are willing to lose local saves. No physical device testing or independent security certification was performed.
 
-The stored shot bonus and the crash sequence exist only during the fight. This release adds no saved fields, online services or permissions.
+The stored shot bonus and the crash sequence exist only during the fight. The campaign uses the same storage key. Control preferences use a separate browser storage key, phasebound_controls_v1. Inputs are capped at 512 characters and validated as booleans or bounded integer choices. Optional vibration is off by default. The game does not log touch coordinates or transmit settings. No network endpoints or remote assets were added.
+
+## Merchant and local progression
+
+Each purchase stores the amount paid. Existing v0.4.9 ownership flags without a payment record use the previous prices. Only the original or current price for each item is accepted. Available credits equal validated distinct shards in cleared stages minus these payments. The loader checks strict booleans, affordability and discovery before granting upgrades. Failed purchase writes roll back the in-memory change. Practice has no purchase rights. Local data can be edited by a device owner. This is a single-player currency with no real-money or network functionality. Keep one active game tab per save to avoid competing writes.
+
+
+## Movement gear
+
+Boss practice begins inside an arena and cannot save results. The movement choice is one allowlisted value. A new slot requires a 30 CR receipt, discovery and sufficient banked shards. Legacy saves with the first boss clear can retain their previously earned movement slot at zero cost. Swaps retain the original receipt. An unsuccessful save restores the previous loadout and balance. These checks protect ordinary single-player progression. A local player can still modify their own game or progress.
+
+## Navigation and progression
+
+The Shop shortcut checks for a campaign discovery and excludes practice. Purchases use only saved shard records. Shop visits preserve the current run in memory. The results panel can be redrawn independently of awarding credits and kills. A midair equipment change preserves a spent aerial action until landing. The Main Menu warning protects against accidentally abandoning pickups during a campaign stage.
+
+## Chapter difficulties
+
+Hard availability comes from validated Normal boss records. Hard records are bounded to 15 stages and must form a continuous sequence within each eligible chapter. Unknown difficulty selections are rejected at stage entry. Relative stage times must be finite and in range. The game derives veteran achievements from completed Hard chapters. The existing per-stage shard sets prevent extra payments on the same shard across difficulties. Practice uses its own difficulty setting and cannot bank rewards.
+
+The menu art uses local drawing commands. The packaged game has no new network dependencies. The regular security caveat about a device owner being able to modify their own local save still applies.

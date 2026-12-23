@@ -1,8 +1,20 @@
-Phasebound v0.4.7 — 20 December 2026
+Phasebound v0.6.1 — 21 December 2026
 
-96 game and integrity checks passed in tests/test_practice.cjs. Tests load both shipped game scripts in Node with simulated page elements, events and storage. The touch configuration also exercises reduced motion. Cases include all stage and boss starts, phase changes, bonus activation and consumption, armor, resets, boss crashes, pause, timing, campaign exit rewards and practice isolation. Each boss was defeated with normal weapon damage and scripted firing and phase switching. Targeted tests also used synthetic state. Selected frames were rendered and inspected using a Canvas implementation. See practice-test-results.txt.
+532 game and integrity checks passed under Node with simulated page elements, events and storage. See practice-test-results.txt.
+
+Eight checks across keyboard and touch profiles cover the banner sprites, changing suits and weapons, buying the Copperhead and matching the starting pose in a stage. A separate comparison rendered 14 stage frames in v0.6.0 and v0.6.1 with the same Canvas implementation. All 14 PNG pairs matched byte for byte. The samples include both directions, both phases, all seven guns and three enemy types.
+
+The tests exercise the main menu at seven widths with simulated keyboard and touch input. They check chapter eligibility from earlier save data, malformed or orphaned records, mode switching, the 15 Hard stages, separate completion records, unique shard awards and practice isolation. Both profiles complete 1-1 in Normal and Hard with basic movement and no respawns. The other Hard progression checks use controlled stage-end fixtures.
+
+Scripted combat cleared each of the five bosses in both modes with three HP, basic movement and the Void Blaster. In a separate stationary test at the Archivist spawn, phase switching and continuous fire with each of the seven weapons failed to win even with five HP. Tests check each new boss warning and damaging hit, both phases of the main beam and the Striker dive path. The menu preview was rendered directly from the game code with a Canvas implementation.
+
+52 of these checks cover navigation on simulated keyboard and touch profiles. They check discovery and practice restrictions, both new shortcuts, canceling and confirming exits, keeping a paused run and its pickups, the Cinder Row route, purchases and movement swaps, boss state, repeated results visits, final-stage navigation, replay and progression. The tests exercise the game script and button handlers using a simulated page. They do not measure CSS layout.
+
+Each of the 30 long crossings was exercised with both keyboard and touch events. Tests start on the approach with enemies removed. The basic route uses regular jumps and a midair switch. Dash and double jump each cleared the same gap while skipping the second platform. A separate set of tests tried to cross in each fixed color, with a running start and late jump, using all three movement options. All 360 fixed-color attempts fell. The test also estimates maximum jump reach to check spacing.
+
+Both profiles finished Stage 1-1 from spawn with enemies active, no movement upgrade and no respawns. The suite also covers the secret route, shop, save migration, rollback, practice isolation, equipment, spikes, projectiles, five boss fights, core colors and crash sequences. Isolated fixtures check the exit, checkpoint and shop logic. Game frames were rendered with a Canvas implementation.
 
 26 local server checks passed with python tests/test_game.py --http-only. See http-test-results.txt.
 12 service worker checks passed with Node and mocked worker APIs. See worker-test-results.txt.
 
-The Chromium executable was unavailable. The extended Playwright suite was not run for this build. Actual browser layout, Windows launcher, physical phones, PWA installation and offline updates, and complete human campaign playthroughs remain unverified.
+The Chromium executable was unavailable. The extended Playwright suite was not run. Real browser and phone layout, physical controls, Windows launcher, PWA installation and offline updates, and full human campaign playthroughs remain unverified.

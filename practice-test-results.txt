@@ -4,16 +4,41 @@ PASS script digest in CSP
 PASS style digest in CSP
 PASS script digest in CSP
 PASS script digest in CSP
+PASS keyboard default mode
+PASS keyboard settings parser rejects invalid data
+PASS keyboard settings toggled and preview available
+PASS keyboard separate preference storage
+PASS keyboard all 30 gaps need both colors · basic jump
+PASS keyboard all 30 gaps need both colors · dash skips a ledge
+PASS keyboard all 30 gaps need both colors · double skips a ledge
+PASS keyboard single-color running attempts fall in both phases · basic
+PASS keyboard single-color running attempts fall in both phases · dash
+PASS keyboard single-color running attempts fall in both phases · double
 PASS keyboard campaign locks enforced
 PASS keyboard cancel test picker restores live run
 PASS keyboard pause opens picker
 PASS keyboard all shortcuts available
 PASS keyboard invalid targets rejected
 PASS keyboard 15 stage starts, skills, lethal spikes and finishes
+PASS keyboard pink cannot damage blue core 2
+PASS keyboard large hits cannot bypass color change 2
+PASS keyboard in-flight shots retain their original phase 2
 PASS keyboard timed crash, pause, clock and health vs The Gatekeeper
+PASS keyboard pink cannot damage blue core 5
+PASS keyboard large hits cannot bypass color change 5
+PASS keyboard in-flight shots retain their original phase 5
 PASS keyboard timed crash, pause, clock and health vs Prism Warden
+PASS keyboard pink cannot damage blue core 8
+PASS keyboard large hits cannot bypass color change 8
+PASS keyboard in-flight shots retain their original phase 8
 PASS keyboard timed crash, pause, clock and health vs The Archivist
+PASS keyboard pink cannot damage blue core 11
+PASS keyboard large hits cannot bypass color change 11
+PASS keyboard in-flight shots retain their original phase 11
 PASS keyboard timed crash, pause, clock and health vs Iron Bloom
+PASS keyboard pink cannot damage blue core 14
+PASS keyboard large hits cannot bypass color change 14
+PASS keyboard in-flight shots retain their original phase 14
 PASS keyboard timed crash, pause, clock and health vs The Null King
 PASS keyboard 5 arenas, weapons, respawns, restarts, wins, retries and next boss
 PASS keyboard matching orb damages phase 0
@@ -34,31 +59,259 @@ PASS keyboard arena restart cancels wreck
 PASS keyboard campaign stage exit held during crash
 PASS keyboard stage waits for exit after crash
 PASS keyboard exit completes stage after crash
-PASS keyboard live combat with normal shots vs The Gatekeeper
-PASS keyboard live combat with normal shots vs Prism Warden
-PASS keyboard live combat with normal shots vs The Archivist
-PASS keyboard live combat with normal shots vs Iron Bloom
-PASS keyboard live combat with normal shots vs The Null King
+PASS keyboard live normal The Gatekeeper win with basic movement and 3 HP
+PASS keyboard live normal Prism Warden win with basic movement and 3 HP
+PASS keyboard live normal The Archivist win with basic movement and 3 HP
+PASS keyboard live normal Iron Bloom win with basic movement and 3 HP
+PASS keyboard live normal The Null King win with basic movement and 3 HP
+PASS keyboard live hard The Gatekeeper win with basic movement and 3 HP
+PASS keyboard live hard Prism Warden win with basic movement and 3 HP
+PASS keyboard live hard The Archivist win with basic movement and 3 HP
+PASS keyboard live hard Iron Bloom win with basic movement and 3 HP
+PASS keyboard live hard The Null King win with basic movement and 3 HP
+PASS keyboard camping with 5 HP fails vs Archivist, gun 0
+PASS keyboard camping with 5 HP fails vs Archivist, gun 1
+PASS keyboard camping with 5 HP fails vs Archivist, gun 2
+PASS keyboard camping with 5 HP fails vs Archivist, gun 3
+PASS keyboard camping with 5 HP fails vs Archivist, gun 4
+PASS keyboard camping with 5 HP fails vs Archivist, gun 5
+PASS keyboard camping with 5 HP fails vs Archivist, gun 6
 PASS keyboard campaign unchanged, zero practice writes
 PASS keyboard campaign still locked after practice
 PASS keyboard campaign loadout restored
-PASS keyboard six guns fire horizontally both directions
+PASS keyboard seven guns fire horizontally both directions
 PASS keyboard normal saving resumes
 PASS keyboard campaign exit banks The Gatekeeper once
 PASS keyboard campaign exit banks Prism Warden once
 PASS keyboard campaign exit banks The Archivist once
 PASS keyboard campaign exit banks Iron Bloom once
 PASS keyboard campaign exit banks The Null King once
+PASS keyboard normal blue jump stays in bounds
+PASS keyboard practice reaches Rook but never banks discovery or purchases
+PASS keyboard all eight secret jumps, discovery, no stage skip
+PASS keyboard empty wallet blocks purchases
+PASS keyboard returns safely to stage 1-1
+PASS keyboard first clear credits saved shards
+PASS keyboard repeat clear cannot duplicate credits
+PASS keyboard withdraw once, preserve all original shards and refuse overdraft
+PASS keyboard Copperhead automatically equipped after leaving shop
+PASS keyboard two fully collected chapters can fund both items
+PASS keyboard failed purchase rolls back
+PASS keyboard both upgrades survive a reload
+PASS keyboard checkpoint fills five HP
+PASS keyboard respawn fills five HP
+PASS keyboard boss starts with five HP
+PASS keyboard legacy save automatically earns credits
+PASS keyboard forged balances and unfunded flags ignored
+PASS keyboard all relics named and menu accessible
+PASS keyboard chapter three has 243 shards and 65% funds both items
+PASS keyboard copper blocked one credit short
+PASS keyboard copper exact price and reload
+PASS keyboard armor blocked one credit short
+PASS keyboard armor exact price and reload
+PASS keyboard 0.4.9 purchases keep both items and original change
+PASS keyboard old gun and new suit charge 118
+PASS keyboard old suit and new gun charge 86
+PASS keyboard suit first still totals 150
+PASS keyboard reject unsupported prices, negative amounts and invalid receipts
+PASS keyboard clearing every stage no longer grants free gear
+PASS keyboard both movement choices blocked at 29
+PASS keyboard dash failed first purchase rolls back
+PASS keyboard dash exact price and saved selection
+PASS keyboard dash ignores repeat buy
+PASS keyboard dash respects air jump
+PASS keyboard dash respects dash
+PASS keyboard dash retained if swap cannot save
+PASS keyboard dash free exchange persists
+PASS keyboard double failed first purchase rolls back
+PASS keyboard double exact price and saved selection
+PASS keyboard double ignores repeat buy
+PASS keyboard double respects air jump
+PASS keyboard double respects dash
+PASS keyboard double retained if swap cannot save
+PASS keyboard double free exchange persists
+PASS keyboard 180 CR covers full selection
+PASS keyboard invalid gear and invalid payment removed
+PASS keyboard migrate earned skills from older campaign saves
+PASS keyboard practice selector tests dash independently
+PASS keyboard resuming a run preserves its original loadout
+PASS keyboard practice selector tests double jump independently
+PASS keyboard practice cannot spend on gear
+PASS keyboard 1-1 live route from spawn to exit without movement gear
+PASS keyboard clear screen explains locked shop
+PASS keyboard clear screen Main Menu returns immediately
+PASS keyboard pause screen explains locked shop
+PASS keyboard shop shortcut requires prior discovery
+PASS keyboard mid-stage exit asks before abandoning a run
+PASS keyboard cancel exit and resume
+PASS keyboard header exit follows same warning
+PASS keyboard shop return is pause
+PASS keyboard cancel exit from garage retains destination
+PASS keyboard shop preserves run and equips purchases
+PASS keyboard resume after shop includes correct dash control
+PASS keyboard Escape backs out to pause and a swap cannot stack aerial skills
+PASS keyboard used air action still spent after resume
+PASS keyboard Main Menu preserves paid upgrades without banking the run
+PASS keyboard boss fight resumes with same charge, clock and health
+PASS keyboard new credits available on results
+PASS keyboard results retained and wallet updated
+PASS keyboard reopening results never re-awards credit or kills
+PASS keyboard next stage uses newly purchased gear
+PASS keyboard replay after results shop keeps the selected stage
+PASS keyboard final screen has shop, replay and Main Menu without a next stage
+PASS keyboard normal garage still returns to Chapters
+PASS keyboard pause in Cinder Row keeps rooftop position
+PASS keyboard visiting Rook in person still returns to stage 1-1
+PASS keyboard practice shortcut disabled even after discovery
+PASS keyboard practice shortcut restores main menu
+PASS keyboard hard locked at start
+PASS keyboard no hard entry by calling start early
+PASS keyboard reject orphaned or malformed Hard records
+PASS keyboard old chapter 1 unlock
+PASS keyboard hard starts with first stage only 0
+PASS keyboard return from loadout preserves mode 0
+PASS keyboard old chapter 2 unlock
+PASS keyboard hard starts with first stage only 1
+PASS keyboard return from loadout preserves mode 1
+PASS keyboard old chapter 3 unlock
+PASS keyboard hard starts with first stage only 2
+PASS keyboard return from loadout preserves mode 2
+PASS keyboard old chapter 4 unlock
+PASS keyboard hard starts with first stage only 3
+PASS keyboard return from loadout preserves mode 3
+PASS keyboard old chapter 5 unlock
+PASS keyboard hard starts with first stage only 4
+PASS keyboard return from loadout preserves mode 4
+PASS keyboard normal boss exposes chapter challenge 0
+PASS keyboard cannot skip unopened Hard stage 0
+PASS keyboard extra enemies on Hard stage 0
+PASS keyboard extra enemies on Hard stage 1
+PASS keyboard extra enemies on Hard stage 2
+PASS keyboard chapter 0 Hard ends independently
+PASS keyboard Hard medal and three clears survive reload 0
+PASS keyboard Hard replay and restart 0
+PASS keyboard normal boss exposes chapter challenge 1
+PASS keyboard cannot skip unopened Hard stage 1
+PASS keyboard extra enemies on Hard stage 3
+PASS keyboard extra enemies on Hard stage 4
+PASS keyboard extra enemies on Hard stage 5
+PASS keyboard chapter 1 Hard ends independently
+PASS keyboard Hard medal and three clears survive reload 1
+PASS keyboard Hard replay and restart 1
+PASS keyboard normal boss exposes chapter challenge 2
+PASS keyboard cannot skip unopened Hard stage 2
+PASS keyboard extra enemies on Hard stage 6
+PASS keyboard extra enemies on Hard stage 7
+PASS keyboard extra enemies on Hard stage 8
+PASS keyboard chapter 2 Hard ends independently
+PASS keyboard Hard medal and three clears survive reload 2
+PASS keyboard Hard replay and restart 2
+PASS keyboard normal boss exposes chapter challenge 3
+PASS keyboard cannot skip unopened Hard stage 3
+PASS keyboard extra enemies on Hard stage 9
+PASS keyboard extra enemies on Hard stage 10
+PASS keyboard extra enemies on Hard stage 11
+PASS keyboard chapter 3 Hard ends independently
+PASS keyboard Hard medal and three clears survive reload 3
+PASS keyboard Hard replay and restart 3
+PASS keyboard normal boss exposes chapter challenge 4
+PASS keyboard cannot skip unopened Hard stage 4
+PASS keyboard extra enemies on Hard stage 12
+PASS keyboard extra enemies on Hard stage 13
+PASS keyboard extra enemies on Hard stage 14
+PASS keyboard chapter 4 Hard ends independently
+PASS keyboard Hard medal and three clears survive reload 4
+PASS keyboard Hard replay and restart 4
+PASS keyboard Admin Hard practice
+PASS keyboard Hard arena restart and death preserve mode
+PASS keyboard pending selection does not change resumed difficulty
+PASS keyboard increased HP and new warning 0
+PASS keyboard live hazard deals damage 0
+PASS keyboard increased HP and new warning 1
+PASS keyboard live hazard deals damage 1
+PASS keyboard increased HP and new warning 2
+PASS keyboard live hazard deals damage 2
+PASS keyboard increased HP and new warning 3
+PASS keyboard live hazard deals damage 3
+PASS keyboard increased HP and new warning 4
+PASS keyboard live hazard deals damage 4
+PASS keyboard amber warning safe 0
+PASS keyboard amber ignores phase 0
+PASS keyboard amber warning safe 1
+PASS keyboard amber ignores phase 1
+PASS keyboard Striker locks in before diving
+PASS keyboard dive hits the marked spot
+PASS keyboard Striker returns to perch
+PASS keyboard extra practice runs never write the campaign
+PASS keyboard menu hit areas fit without overlaps at 312
+PASS keyboard menu hit areas fit without overlaps at 390
+PASS keyboard menu hit areas fit without overlaps at 540
+PASS keyboard menu hit areas fit without overlaps at 680
+PASS keyboard menu hit areas fit without overlaps at 820
+PASS keyboard menu hit areas fit without overlaps at 960
+PASS keyboard menu hit areas fit without overlaps at 1114
+PASS keyboard Hard 1-1 end to end, base movement, no bonus for repeat shards
+PASS keyboard banner shows starting visor, suit, sidearm and walker
+PASS keyboard banner updates after choosing Amethyst and Void Blaster
+PASS keyboard shop equipment updates the banner
+PASS keyboard world uses same idle pose, colors and Copperhead as banner
+PASS touch default mode
+PASS touch settings parser rejects invalid data
+PASS touch settings toggled and preview available
+PASS touch separate preference storage
+PASS touch all 360 phone layout combinations fit and have separate hit areas
+PASS touch no auto-fire without threats
+PASS touch no auto turn or firing at enemy behind
+PASS touch run + jump + auto-fire forward together
+PASS touch lifting jump keeps movement
+PASS touch slide reverses while still captured
+PASS touch canceled movement stops
+PASS touch second finger holds independent direction
+PASS touch capture loss clears movement
+PASS touch field fires manually without targets
+PASS touch pause releases all controls
+PASS touch change mode and resume mid-stage
+PASS touch classic waits for trigger
+PASS touch classic fires manually
+PASS vibration enabled explicitly
+PASS vibration off after reset
+PASS touch jump buffered shortly before landing
+PASS touch jump accepted just after walking off a ledge
+PASS touch automatic shots at flying enemies stay horizontal and face left
+PASS touch defeated targets do not trigger auto fire
+PASS touch phase switching and movement together
+PASS touch rotation clears held inputs and retains run
+PASS touch all 30 gaps need both colors · basic jump
+PASS touch all 30 gaps need both colors · dash skips a ledge
+PASS touch all 30 gaps need both colors · double skips a ledge
+PASS touch single-color running attempts fall in both phases · basic
+PASS touch single-color running attempts fall in both phases · dash
+PASS touch single-color running attempts fall in both phases · double
 PASS touch campaign locks enforced
 PASS touch cancel test picker restores live run
 PASS touch pause opens picker
 PASS touch all shortcuts available
 PASS touch invalid targets rejected
 PASS touch 15 stage starts, skills, lethal spikes and finishes
+PASS touch pink cannot damage blue core 2
+PASS touch large hits cannot bypass color change 2
+PASS touch in-flight shots retain their original phase 2
 PASS touch timed crash, pause, clock and health vs The Gatekeeper
+PASS touch pink cannot damage blue core 5
+PASS touch large hits cannot bypass color change 5
+PASS touch in-flight shots retain their original phase 5
 PASS touch timed crash, pause, clock and health vs Prism Warden
+PASS touch pink cannot damage blue core 8
+PASS touch large hits cannot bypass color change 8
+PASS touch in-flight shots retain their original phase 8
 PASS touch timed crash, pause, clock and health vs The Archivist
+PASS touch pink cannot damage blue core 11
+PASS touch large hits cannot bypass color change 11
+PASS touch in-flight shots retain their original phase 11
 PASS touch timed crash, pause, clock and health vs Iron Bloom
+PASS touch pink cannot damage blue core 14
+PASS touch large hits cannot bypass color change 14
+PASS touch in-flight shots retain their original phase 14
 PASS touch timed crash, pause, clock and health vs The Null King
 PASS touch 5 arenas, weapons, respawns, restarts, wins, retries and next boss
 PASS touch matching orb damages phase 0
@@ -79,19 +332,202 @@ PASS touch arena restart cancels wreck
 PASS touch campaign stage exit held during crash
 PASS touch stage waits for exit after crash
 PASS touch exit completes stage after crash
-PASS touch live combat with normal shots vs The Gatekeeper
-PASS touch live combat with normal shots vs Prism Warden
-PASS touch live combat with normal shots vs The Archivist
-PASS touch live combat with normal shots vs Iron Bloom
-PASS touch live combat with normal shots vs The Null King
+PASS touch live normal The Gatekeeper win with basic movement and 3 HP
+PASS touch live normal Prism Warden win with basic movement and 3 HP
+PASS touch live normal The Archivist win with basic movement and 3 HP
+PASS touch live normal Iron Bloom win with basic movement and 3 HP
+PASS touch live normal The Null King win with basic movement and 3 HP
+PASS touch live hard The Gatekeeper win with basic movement and 3 HP
+PASS touch live hard Prism Warden win with basic movement and 3 HP
+PASS touch live hard The Archivist win with basic movement and 3 HP
+PASS touch live hard Iron Bloom win with basic movement and 3 HP
+PASS touch live hard The Null King win with basic movement and 3 HP
+PASS touch camping with 5 HP fails vs Archivist, gun 0
+PASS touch camping with 5 HP fails vs Archivist, gun 1
+PASS touch camping with 5 HP fails vs Archivist, gun 2
+PASS touch camping with 5 HP fails vs Archivist, gun 3
+PASS touch camping with 5 HP fails vs Archivist, gun 4
+PASS touch camping with 5 HP fails vs Archivist, gun 5
+PASS touch camping with 5 HP fails vs Archivist, gun 6
 PASS touch campaign unchanged, zero practice writes
 PASS touch campaign still locked after practice
 PASS touch campaign loadout restored
-PASS touch six guns fire horizontally both directions
+PASS touch seven guns fire horizontally both directions
 PASS touch normal saving resumes
 PASS touch campaign exit banks The Gatekeeper once
 PASS touch campaign exit banks Prism Warden once
 PASS touch campaign exit banks The Archivist once
 PASS touch campaign exit banks Iron Bloom once
 PASS touch campaign exit banks The Null King once
-96 checks passed (Node with simulated page, controls and storage)
+PASS touch normal blue jump stays in bounds
+PASS touch practice reaches Rook but never banks discovery or purchases
+PASS touch all eight secret jumps, discovery, no stage skip
+PASS touch empty wallet blocks purchases
+PASS touch returns safely to stage 1-1
+PASS touch first clear credits saved shards
+PASS touch repeat clear cannot duplicate credits
+PASS touch withdraw once, preserve all original shards and refuse overdraft
+PASS touch Copperhead automatically equipped after leaving shop
+PASS touch two fully collected chapters can fund both items
+PASS touch failed purchase rolls back
+PASS touch both upgrades survive a reload
+PASS touch checkpoint fills five HP
+PASS touch respawn fills five HP
+PASS touch boss starts with five HP
+PASS touch legacy save automatically earns credits
+PASS touch forged balances and unfunded flags ignored
+PASS touch all relics named and menu accessible
+PASS touch chapter three has 243 shards and 65% funds both items
+PASS touch copper blocked one credit short
+PASS touch copper exact price and reload
+PASS touch armor blocked one credit short
+PASS touch armor exact price and reload
+PASS touch 0.4.9 purchases keep both items and original change
+PASS touch old gun and new suit charge 118
+PASS touch old suit and new gun charge 86
+PASS touch suit first still totals 150
+PASS touch reject unsupported prices, negative amounts and invalid receipts
+PASS touch clearing every stage no longer grants free gear
+PASS touch both movement choices blocked at 29
+PASS touch dash failed first purchase rolls back
+PASS touch dash exact price and saved selection
+PASS touch dash ignores repeat buy
+PASS touch dash correct mobile controls
+PASS touch dash respects air jump
+PASS touch dash respects dash
+PASS touch dash retained if swap cannot save
+PASS touch dash free exchange persists
+PASS touch double failed first purchase rolls back
+PASS touch double exact price and saved selection
+PASS touch double ignores repeat buy
+PASS touch double correct mobile controls
+PASS touch double respects air jump
+PASS touch double respects dash
+PASS touch double retained if swap cannot save
+PASS touch double free exchange persists
+PASS touch 180 CR covers full selection
+PASS touch invalid gear and invalid payment removed
+PASS touch migrate earned skills from older campaign saves
+PASS touch practice selector tests dash independently
+PASS touch resuming a run preserves its original loadout
+PASS touch practice selector tests double jump independently
+PASS touch practice cannot spend on gear
+PASS touch 1-1 live route from spawn to exit without movement gear
+PASS touch clear screen explains locked shop
+PASS touch clear screen Main Menu returns immediately
+PASS touch pause screen explains locked shop
+PASS touch shop shortcut requires prior discovery
+PASS touch mid-stage exit asks before abandoning a run
+PASS touch cancel exit and resume
+PASS touch header exit follows same warning
+PASS touch shop return is pause
+PASS touch cancel exit from garage retains destination
+PASS touch shop preserves run and equips purchases
+PASS touch resume after shop includes correct dash control
+PASS touch Escape backs out to pause and a swap cannot stack aerial skills
+PASS touch used air action still spent after resume
+PASS touch Main Menu preserves paid upgrades without banking the run
+PASS touch boss fight resumes with same charge, clock and health
+PASS touch new credits available on results
+PASS touch results retained and wallet updated
+PASS touch reopening results never re-awards credit or kills
+PASS touch next stage uses newly purchased gear
+PASS touch replay after results shop keeps the selected stage
+PASS touch final screen has shop, replay and Main Menu without a next stage
+PASS touch normal garage still returns to Chapters
+PASS touch pause in Cinder Row keeps rooftop position
+PASS touch visiting Rook in person still returns to stage 1-1
+PASS touch practice shortcut disabled even after discovery
+PASS touch practice shortcut restores main menu
+PASS touch hard locked at start
+PASS touch no hard entry by calling start early
+PASS touch reject orphaned or malformed Hard records
+PASS touch old chapter 1 unlock
+PASS touch hard starts with first stage only 0
+PASS touch return from loadout preserves mode 0
+PASS touch old chapter 2 unlock
+PASS touch hard starts with first stage only 1
+PASS touch return from loadout preserves mode 1
+PASS touch old chapter 3 unlock
+PASS touch hard starts with first stage only 2
+PASS touch return from loadout preserves mode 2
+PASS touch old chapter 4 unlock
+PASS touch hard starts with first stage only 3
+PASS touch return from loadout preserves mode 3
+PASS touch old chapter 5 unlock
+PASS touch hard starts with first stage only 4
+PASS touch return from loadout preserves mode 4
+PASS touch normal boss exposes chapter challenge 0
+PASS touch cannot skip unopened Hard stage 0
+PASS touch extra enemies on Hard stage 0
+PASS touch extra enemies on Hard stage 1
+PASS touch extra enemies on Hard stage 2
+PASS touch chapter 0 Hard ends independently
+PASS touch Hard medal and three clears survive reload 0
+PASS touch Hard replay and restart 0
+PASS touch normal boss exposes chapter challenge 1
+PASS touch cannot skip unopened Hard stage 1
+PASS touch extra enemies on Hard stage 3
+PASS touch extra enemies on Hard stage 4
+PASS touch extra enemies on Hard stage 5
+PASS touch chapter 1 Hard ends independently
+PASS touch Hard medal and three clears survive reload 1
+PASS touch Hard replay and restart 1
+PASS touch normal boss exposes chapter challenge 2
+PASS touch cannot skip unopened Hard stage 2
+PASS touch extra enemies on Hard stage 6
+PASS touch extra enemies on Hard stage 7
+PASS touch extra enemies on Hard stage 8
+PASS touch chapter 2 Hard ends independently
+PASS touch Hard medal and three clears survive reload 2
+PASS touch Hard replay and restart 2
+PASS touch normal boss exposes chapter challenge 3
+PASS touch cannot skip unopened Hard stage 3
+PASS touch extra enemies on Hard stage 9
+PASS touch extra enemies on Hard stage 10
+PASS touch extra enemies on Hard stage 11
+PASS touch chapter 3 Hard ends independently
+PASS touch Hard medal and three clears survive reload 3
+PASS touch Hard replay and restart 3
+PASS touch normal boss exposes chapter challenge 4
+PASS touch cannot skip unopened Hard stage 4
+PASS touch extra enemies on Hard stage 12
+PASS touch extra enemies on Hard stage 13
+PASS touch extra enemies on Hard stage 14
+PASS touch chapter 4 Hard ends independently
+PASS touch Hard medal and three clears survive reload 4
+PASS touch Hard replay and restart 4
+PASS touch Admin Hard practice
+PASS touch Hard arena restart and death preserve mode
+PASS touch pending selection does not change resumed difficulty
+PASS touch increased HP and new warning 0
+PASS touch live hazard deals damage 0
+PASS touch increased HP and new warning 1
+PASS touch live hazard deals damage 1
+PASS touch increased HP and new warning 2
+PASS touch live hazard deals damage 2
+PASS touch increased HP and new warning 3
+PASS touch live hazard deals damage 3
+PASS touch increased HP and new warning 4
+PASS touch live hazard deals damage 4
+PASS touch amber warning safe 0
+PASS touch amber ignores phase 0
+PASS touch amber warning safe 1
+PASS touch amber ignores phase 1
+PASS touch Striker locks in before diving
+PASS touch dive hits the marked spot
+PASS touch Striker returns to perch
+PASS touch extra practice runs never write the campaign
+PASS touch menu hit areas fit without overlaps at 312
+PASS touch menu hit areas fit without overlaps at 390
+PASS touch menu hit areas fit without overlaps at 540
+PASS touch menu hit areas fit without overlaps at 680
+PASS touch menu hit areas fit without overlaps at 820
+PASS touch menu hit areas fit without overlaps at 960
+PASS touch menu hit areas fit without overlaps at 1114
+PASS touch Hard 1-1 end to end, base movement, no bonus for repeat shards
+PASS touch banner shows starting visor, suit, sidearm and walker
+PASS touch banner updates after choosing Amethyst and Void Blaster
+PASS touch shop equipment updates the banner
+PASS touch world uses same idle pose, colors and Copperhead as banner
+532 checks passed (Node with simulated page, controls and storage)
